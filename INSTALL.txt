@@ -1,0 +1,9 @@
+B-Quest v3 — iPhone installation
+
+1. Extract ZIP. Upload index.html, words.js, audio.js, sw.js, manifest.webmanifest, icon.png and .nojekyll to the root of a static HTTPS site (e.g. GitHub Pages).
+2. Open the published URL in Safari. Add to Home Screen, enable Open as Web App if shown.
+3. Open from Home Screen while online and wait for Offline ready. Reopen if needed.
+4. Switch on airplane mode and disable Wi-Fi, close and reopen the app, then test a quest and the speaker button.
+5. Progress remains on this device. DATA > EXPORT BACKUP / Restore backup to transfer from v2.
+
+The site files contain the name Yuri; if published publicly the code can be viewed by others. No scores are uploaded. Voice recordings are locally synthesized British English (eSpeak); highlights are approximate. iPhone real-device testing has not yet been performed.
